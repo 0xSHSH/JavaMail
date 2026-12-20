@@ -22,3 +22,12 @@ jobs:
       - run: npm ci
       - run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f sql/postgres.sql
       - run: npm test
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Exchange messages in separate Chrome sessions
+        run: |
+          python -m pip install playwright==1.55.0
+          node server.js &
+          curl --retry 5 --retry-connrefused -fsS http://127.0.0.1:3000/ >/dev/null
+          CHROME="$(which google-chrome)" python tests/browser.py
