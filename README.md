@@ -34,3 +34,10 @@ Use a disposable database with the schema installed. Tests create accounts and m
 ## Original Java version
 
 The [Tomcat setup guide](JAVA.md) covers the original Java Servlets, JSP and MySQL application. It runs separately. The Vercel version starts with an empty PostgreSQL database and does not import old accounts or mail.
+
+
+---
+
+If you found this repository useful, you can support [Shanmukh Sharma’s open-source work](https://buymeacoffee.com/shanmukhsharma).
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/shanmukhsharma)
